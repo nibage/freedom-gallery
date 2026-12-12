@@ -9,7 +9,7 @@
 A portable, private photo and video gallery that runs directly from one local HTML file.
 Browse thousands of files, build albums and tags, and keep ownership of your original media.
 
-[**Download application ZIP**](https://github.com/nibage/freedom_gallery/releases/download/v7.9.5/freedom-gallery-v7.9.5.zip) · [**Download demo ZIP**](https://github.com/nibage/freedom_gallery/releases/download/v7.9.5/freedom-gallery-demo-v7.9.5.zip) · [Latest release](https://github.com/nibage/freedom_gallery/releases/latest) · [Explore the demo](#try-the-demo) · [Technical documentation](#technical-documentation)
+[**Try it online**](https://filedn.eu/lgFzKBFY5goSUgPypbjHYVL/freedom-gallery-v7.9.5/) · [**Download application ZIP**](https://github.com/nibage/freedom_gallery/releases/download/v7.9.5/freedom-gallery-v7.9.5.zip) · [**Download demo ZIP**](https://github.com/nibage/freedom_gallery/releases/download/v7.9.5/freedom-gallery-demo-v7.9.5.zip) · [Latest release](https://github.com/nibage/freedom_gallery/releases/latest) · [Explore the demo](#try-the-demo) · [Technical documentation](#technical-documentation)
 
 </div>
 
